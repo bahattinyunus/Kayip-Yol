@@ -49,3 +49,7 @@ Bu depo, sadece bir veri toplama alanı değil, aynı zamanda bir **"Tarihsel Me
 
 ---
 *"Yol kayıp olsa da, izler her zaman oradadır."*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
